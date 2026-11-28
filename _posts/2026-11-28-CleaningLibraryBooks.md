@@ -4,6 +4,46 @@ categories: [Media Management]
 tags: [media, books, ebooks, library, bookorbit, audiobooks]
 ---
 
+## Overview
+
+Books should be cleaned in BookOrbit to ensure that the metadata is accurate and complete, and that the books are organized in the correct libraries. Cleaning books involves updating metadata, merging duplicate books, and moving books to the appropriate library.
+
+### Handling Uncertainty
+
+When cleaning books, there may be uncertainty about which metadata is correct or which library a book should be in. In these cases, it is recommended to consult with other users or refer to external sources to verify the information. If you are unsure about a book's metadata or library placement, it is better to leave it as is rather than risk introducing incorrect information.
+
+### Order of Operations
+
+When cleaning existing library books in BookOrbit, it is recommended to follow this order of operations:
+
+1. Create a Smart Scope for books that need cleaning
+2. Update metadata for each book
+3. Merge duplicate books, ensuring that the correct metadata is retained for the merged book
+4. Move books to the appropriate library, ensuring that the book is in the correct library for its genre and format
+
+### Required Fields
+
+When cleaning books, it is important to ensure that the following fields are filled in for each book:
+
+- All Books:
+  - Title
+  - Author
+  - Book Cover
+  - Series Name (if applicable)
+  - Series Number (if applicable)
+- eBooks:
+  - Hardcover provider ID
+  - ISBN-13
+- Audiobooks:
+  - Audiobook Cover
+  - Audible or iTunes provider ID
+  - ISBN-13
+- Comics:
+  - Series Name
+  - Series Number
+  - Publisher
+  - ComicVine ID
+
 ## Creating a Smart Scope in BookOrbit
 
 A Smart Scope is a saved search that allows you to filter and organize your library based on specific criteria. To create a Smart Scope for books that need cleaning, follow these steps:
@@ -44,7 +84,7 @@ A Smart Scope is a saved search that allows you to filter and organize your libr
 5. Click "Auto-fill" to automatically populate the metadata fields
     ***WARNING***: Auto-fill occationally fills in incorrect information. Always review the auto-filled metadata for accuracy.
 6. Review the auto-filled metadata and make any necessary adjustments
-    *Note*: Ensure that the title, author, and book cover are accurate and complete. If the book is part of a series, make sure to include the series name and number.
+    *Note*: Ensure that the title, author, ISBN-13 and book cover are accurate and complete. If the book is part of a series, make sure to include the series name and number.
     Hardcover provider ID /must/ be filled in for all ebooks, and Audible or iTunes provider IDs should be filled in for audiobooks. For books with both eBook and audiobook versions, you will likely need to perform a manual search to find the audiobook Metadata, see the If [Auto-fill does not pull correct/complete metadata](#if-auto-fill-does-not-pull-correctcomplete-metadata) section below for instructions on how to do this.
 
     ![Provider ID Fields](../assets/img/2026-11-28-CleaningLibraryBooks/ProviderIDs.png)
@@ -102,3 +142,9 @@ A Smart Scope is a saved search that allows you to filter and organize your libr
 5. Click "Continue"
 
     ![Select Library to Move To](../assets/img/2026-11-28-CleaningLibraryBooks/SelectLibraryToMoveTo.png)
+
+## Tips and Tricks
+
+- The most reliable way to search for metadata is via ISBN. The ISBN can typically be found on the back cover of a book, or in the book's front matter. Auto-fill and manual searches will automatically prefer searching by ISBN if available.
+
+- Auto-fill is preferred for updating metadata, as it will pull metadata from all available sources. However, it is important to review the auto-filled metadata for accuracy, as it may occasionally pull incorrect information.
