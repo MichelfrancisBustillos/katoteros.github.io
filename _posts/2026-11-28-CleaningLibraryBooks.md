@@ -29,3 +29,15 @@ A Smart Scope is a saved search that allows you to filter and organize your libr
     - **Metadata Score**: Choose a score threshold to filter out books that are already well-maintained (e.g., 80 or higher)
 10. Click "Save changes" to save the Smart Scope
     ![Save Changes](../assets/img/2026-11-28-CleaningLibraryBooks/SaveChanges.png)
+
+## Cleaning Books in BookOrbit
+
+1. Navigate to the Smart Scope you created for books that need cleaning
+2. Select a book from the list to open its details page
+3. Click "Edit Metadata" at the top of the page
+4. Review existing metadata
+    *Note*: If the book has a metadata score of 80 or higher, it may not require cleaning. However, if the score is lower, consider updating the metadata to improve its quality.
+5. Click "Auto-fill" to automatically populate the metadata fields
+    ***WARNING***: Auto-fill occationally fills in incorrect information. Always review the auto-filled metadata for accuracy.
+6. Review the auto-filled metadata and make any necessary adjustments
+    *Note*: Ensure that the title, author, and book cover are accurate and complete. If the book is part of a series, make sure to include the series name and number.
