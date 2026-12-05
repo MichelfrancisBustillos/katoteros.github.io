@@ -23,5 +23,9 @@ Linking BookOrbit to KOReader allows you to seamlessly access and read your eBoo
 
     ![Download Plugin](../assets/img/2026-12-05-LinkBookOrbitToKOReader/DownloadPlugin.png)
 9. Unzip the downloaded plugin file and copy the contents to the KOReader plugin directory on your device.
-10. Open KOReader on your device and navigate to the "Plugins" section.
-11. Click "Add Plugin" and select the BookOrbit plugin from the list.
+
+> The following steps may vary depending on your device and operating system. Please refer to the KOReader documentation for specific instructions on how to install plugins.
+{: .prompt-warning }
+
+10.  Open KOReader on your device and navigate to the "Plugins" section.
+11.  Click "Add Plugin" and select the BookOrbit plugin from the list.
