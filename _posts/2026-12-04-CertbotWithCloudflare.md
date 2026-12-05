@@ -12,6 +12,7 @@ tags: [certbot, cloudflare, dns, letsencrypt, https]
     sudo /opt/certbot/bin/pip install --upgrade pip
     sudo /opt/certbot/bin/pip install certbot certbot-dns-cloudflare
     sudo ln -s /opt/certbot/bin/certbot /usr/local/bin/certbot
+    sudo certbot certificates
     ```
 
 2. Create a Cloudflare API token
