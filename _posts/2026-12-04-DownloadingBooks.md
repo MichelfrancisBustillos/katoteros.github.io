@@ -50,9 +50,9 @@ This guide will walk you through the process of downloading new eBooks and Audio
      - A more preferred format (e.g., EPUB instead of PDF, or M4B instead of MP3)
      - A more complete version (e.g., a book with illustrations instead of a text-only version)
 
-    If proceeding with a duplicate book, please ensure that the new book is merged into the existing book to avoid duplicates in the library. See ![Merging Duplicate Books in BookOrbit]({{ site.baseurl }}{% link 2026-11-28-CleaningLibraryBooks.md %}#Merging-Duplicate-Books-in-BookOrbit).
+    If proceeding with a duplicate book, please ensure that the new book is merged into the existing book to avoid duplicates in the library. See [Merging Duplicate Books in BookOrbit]({{ site.baseurl }}{% link _posts/2026-11-28-CleaningLibraryBooks.md %}#Merging-Duplicate-Books-in-BookOrbit).
 
-    - Metadata Match: Ensure that the auto-filled metadata match score is 80% or higher. If the metadata score is low, please DO NOT click "Apply" and update the metadata after filing to ensure that it is accurate and complete. See ![If Auto-fill does not pull correct/complete metadata]({{ site.baseurl }}{% link 2026-11-28-CleaningLibraryBooks.md %}).
+    - Metadata Match: Ensure that the auto-filled metadata match score is 80% or higher. If the metadata score is low, please DO NOT click "Apply" and update the metadata after filing to ensure that it is accurate and complete. See [If Auto-fill does not pull correct/complete metadata]({{ site.baseurl }}{% link _posts/2026-11-28-CleaningLibraryBooks.md %}).
 3. Click "Apply" to apply auto-filled metadata.
 4. Click "Set destination" to select the destination library.
 
