@@ -9,6 +9,7 @@ refactor: true
   | where_exp: 'post', 'post.hidden != true'
   | sort: 'date'
   | reverse %}
+{% assign recent_posts = posts_by_date | slice: 0, 4 %}
 
 {% assign category_names = '' | split: '' %}
 {% for post in posts_by_date %}
@@ -19,7 +20,6 @@ refactor: true
     {% endunless %}
   {% endif %}
 {% endfor %}
-{% assign category_names = category_names | sort %}
 
 <div id="category-post-list" class="flex-grow-1 px-xl-1">
   {% if category_names.size > 1 %}
@@ -30,6 +30,48 @@ refactor: true
       {% endfor %}
     </nav>
   {% endif %}
+
+  <section class="new-posts-section">
+    <header class="category-header">
+      <h2 class="category-heading">
+        <i class="far fa-file-lines fa-fw"></i>
+        New Posts
+      </h2>
+    </header>
+
+    <div class="category-card-grid">
+      {% for post in recent_posts %}
+        <article class="article-preview">
+          <a href="{{ post.url | relative_url }}" class="article-preview-link">
+            <div class="article-preview-icon" aria-hidden="true">
+              <i class="far fa-file-lines"></i>
+            </div>
+
+            <div class="article-preview-body">
+              <div class="article-preview-meta">
+                <span>
+                  <i class="far fa-calendar fa-fw"></i>
+                  {% include datetime.html date=post.date lang=lang %}
+                </span>
+                {% assign post_category = post.categories | first %}
+                {% if post_category %}
+                  <span class="article-preview-tag">{{ post_category }}</span>
+                {% endif %}
+              </div>
+
+              <h3>{{ post.title }}</h3>
+              <p>{% include post-description.html post=post max_length=150 %}</p>
+
+              <span class="article-read-link">
+                Read article
+                <i class="fas fa-arrow-right fa-fw"></i>
+              </span>
+            </div>
+          </a>
+        </article>
+      {% endfor %}
+    </div>
+  </section>
 
   {% for category_name in category_names %}
     {% capture category_url %}/categories/{{ category_name | slugify | url_encode }}/{% endcapture %}

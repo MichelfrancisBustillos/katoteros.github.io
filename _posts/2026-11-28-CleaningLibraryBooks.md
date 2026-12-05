@@ -84,10 +84,10 @@ A Smart Scope is a saved search that allows you to filter and organize your libr
     > If the book has a metadata score of 80 or higher, it may not require cleaning. However, if the score is lower, consider updating the metadata to improve its quality.
     {: .prompt-tip }
 5. Click "Auto-fill" to automatically populate the metadata fields
-    > ***WARNING***: Auto-fill occationally fills in incorrect information. Always review the auto-filled metadata for accuracy.
-    {: .prompt-warn }
+    > Auto-fill occationally fills in incorrect information. Always review the auto-filled metadata for accuracy.
+    {: .prompt-warning }
 6. Review the auto-filled metadata and make any necessary adjustments
-    *Note*: Ensure that the title, author, ISBN-13 and book cover are accurate and complete. If the book is part of a series, make sure to include the series name and number.
+    Ensure that the title, author, ISBN-13 and book cover are accurate and complete. If the book is part of a series, make sure to include the series name and number.
     Hardcover provider ID /must/ be filled in for all ebooks, and Audible or iTunes provider IDs should be filled in for audiobooks. For books with both eBook and audiobook versions, you will likely need to perform a manual search to find the audiobook Metadata, see [If Auto-fill does not pull correct/complete metadata](#if-auto-fill-does-not-pull-correctcomplete-metadata) below for instructions on how to do this.
 
     ![Provider ID Fields](../assets/img/2026-11-28-CleaningLibraryBooks/ProviderIDs.png)
