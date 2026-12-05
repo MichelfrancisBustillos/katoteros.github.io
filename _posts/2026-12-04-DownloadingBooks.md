@@ -21,7 +21,8 @@ This guide will walk you through the process of downloading new eBooks and Audio
 
     ![Get Book](../assets/img/2026-12-04-DownloadingBooks/GetBook.png)
 7. Select the source result you would like to download.
-   *Note: Finding source results may take some time, so please be patient.*
+   > Finding source results may take some time, so please be patient.
+   {: .prompt-tip }
    Books typically return many search results, review the following before selecting one:
    - Title and Author: Ensure the book title and author match the book you are looking for.
    - Format:
@@ -41,7 +42,8 @@ This guide will walk you through the process of downloading new eBooks and Audio
 ## Filing Downloaded Books in BookOrbit
 
 1. Once a book as finished downloading, it will appear in the "Library Dock" section of BookOrbit. Click the "Library Dock" button to view the downloaded books.
-    *Note: If you do not see the "Library Dock" button, please contact an administrator to ensure that you have the correct permissions to view the Library Dock.
+    > Note: If you do not see the "Library Dock" button, please contact an administrator to ensure that you have the correct permissions to view the Library Dock.
+    {: .prompt-tip }
 
     ![Library Dock](../assets/img/2026-12-04-DownloadingBooks/LibraryDock.png)
 2. Review the downloaded book for accuracy.
@@ -50,9 +52,9 @@ This guide will walk you through the process of downloading new eBooks and Audio
      - A more preferred format (e.g., EPUB instead of PDF, or M4B instead of MP3)
      - A more complete version (e.g., a book with illustrations instead of a text-only version)
 
-    If proceeding with a duplicate book, please ensure that the new book is merged into the existing book to avoid duplicates in the library. See [Merging Duplicate Books in BookOrbit]({{ site.baseurl }}{% link _posts/2026-11-28-CleaningLibraryBooks.md %}#Merging-Duplicate-Books-in-BookOrbit).
+    If proceeding with a duplicate book, please ensure that the new book is merged into the existing book to avoid duplicates in the library. See [Merging Duplicate Books in BookOrbit]({% link _posts/2026-11-28-CleaningLibraryBooks.md %}#merging-duplicate-books-in-bookorbit).
 
-    - Metadata Match: Ensure that the auto-filled metadata match score is 80% or higher. If the metadata score is low, please DO NOT click "Apply" and update the metadata after filing to ensure that it is accurate and complete. See [If Auto-fill does not pull correct/complete metadata]({{ site.baseurl }}{% link _posts/2026-11-28-CleaningLibraryBooks.md %}).
+    - Metadata Match: Ensure that the auto-filled metadata match score is 80% or higher. If the metadata score is low, please DO NOT click "Apply" and update the metadata after filing to ensure that it is accurate and complete. See [If Auto-fill does not pull correct/complete metadata]({% link _posts/2026-11-28-CleaningLibraryBooks.md %}#if-auto-fill-does-not-pull-correctcomplete-metadata).
 3. Click "Apply" to apply auto-filled metadata.
 4. Click "Set destination" to select the destination library.
 

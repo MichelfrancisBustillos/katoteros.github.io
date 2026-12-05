@@ -22,26 +22,66 @@ refactor: true
 {% assign category_names = category_names | sort %}
 
 <div id="category-post-list" class="flex-grow-1 px-xl-1">
+  {% if category_names.size > 1 %}
+    <nav class="category-nav" aria-label="Article categories">
+      {% for category_name in category_names %}
+        {% capture category_id %}category-{{ category_name | slugify }}{% endcapture %}
+        <a href="#{{ category_id }}">{{ category_name }}</a>
+      {% endfor %}
+    </nav>
+  {% endif %}
+
   {% for category_name in category_names %}
     {% capture category_url %}/categories/{{ category_name | slugify | url_encode }}/{% endcapture %}
+    {% capture category_id %}category-{{ category_name | slugify }}{% endcapture %}
+    {% assign category_posts = posts_by_date
+      | where_exp: 'post', 'post.categories contains category_name' %}
 
-    <section class="category-posts">
-      <h2 class="category-heading">
-        <i class="far fa-folder-open fa-fw"></i>
-        <a href="{{ category_url | relative_url }}">{{ category_name }}</a>
-      </h2>
+    <section id="{{ category_id }}" class="category-posts">
+      <header class="category-header">
+        <h2 class="category-heading">
+          <i class="far fa-folder-open fa-fw"></i>
+          <a href="{{ category_url | relative_url }}">{{ category_name }}</a>
+        </h2>
+        <a class="category-count" href="{{ category_url | relative_url }}">
+          {{ category_posts.size }} {% if category_posts.size == 1 %}article{% else %}articles{% endif %}
+          <i class="fas fa-arrow-right fa-fw"></i>
+        </a>
+      </header>
 
-      <ul class="category-post-list">
-        {% assign category_posts = posts_by_date
-          | where_exp: 'post', 'post.categories contains category_name' %}
+      <div class="category-card-grid">
         {% for post in category_posts %}
-          <li>
-            <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-            <span class="dash flex-grow-1"></span>
-            {% include datetime.html date=post.date class='text-muted small text-nowrap' lang=lang %}
-          </li>
+          <article class="article-preview">
+            <a href="{{ post.url | relative_url }}" class="article-preview-link">
+              <div class="article-preview-icon" aria-hidden="true">
+                <i class="far fa-file-lines"></i>
+              </div>
+
+              <div class="article-preview-body">
+                <div class="article-preview-meta">
+                  <span>
+                    <i class="far fa-calendar fa-fw"></i>
+                    {% include datetime.html date=post.date lang=lang %}
+                  </span>
+                  {% if post.tags.size > 0 %}
+                    <span class="article-preview-tag">
+                      {{ post.tags | first }}
+                    </span>
+                  {% endif %}
+                </div>
+
+                <h3>{{ post.title }}</h3>
+                <p>{% include post-description.html post=post max_length=150 %}</p>
+
+                <span class="article-read-link">
+                  Read article
+                  <i class="fas fa-arrow-right fa-fw"></i>
+                </span>
+              </div>
+            </a>
+          </article>
         {% endfor %}
-      </ul>
+      </div>
     </section>
   {% endfor %}
 </div>

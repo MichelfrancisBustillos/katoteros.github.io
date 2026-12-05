@@ -68,7 +68,8 @@ A Smart Scope is a saved search that allows you to filter and organize your libr
     ![Add Filter](../assets/img/2026-11-28-CleaningLibraryBooks/AddFilter.png)
 9. Choose the filters you would like to use. For example:
     - **Library**: Choose the library(ies) you want to clean (e.g., "Fiction", "Non-Fiction")
-        *Note*: It is recommended to clean Comic library books separately, as they may have different metadata requirements.
+        > It is recommended to clean Comic library books separately, as they may have different metadata requirements.
+        {: .prompt-tip }
     - **Metadata Score**: Choose a score threshold to filter out books that are already well-maintained (e.g., 80 or higher)
 10. Click "Save changes" to save the Smart Scope
 
@@ -80,12 +81,14 @@ A Smart Scope is a saved search that allows you to filter and organize your libr
 2. Select a book from the list to open its details page
 3. Click "Edit Metadata" at the top of the page
 4. Review existing metadata
-    *Note*: If the book has a metadata score of 80 or higher, it may not require cleaning. However, if the score is lower, consider updating the metadata to improve its quality.
+    > If the book has a metadata score of 80 or higher, it may not require cleaning. However, if the score is lower, consider updating the metadata to improve its quality.
+    {: .prompt-tip }
 5. Click "Auto-fill" to automatically populate the metadata fields
-    ***WARNING***: Auto-fill occationally fills in incorrect information. Always review the auto-filled metadata for accuracy.
+    > ***WARNING***: Auto-fill occationally fills in incorrect information. Always review the auto-filled metadata for accuracy.
+    {: .prompt-warn }
 6. Review the auto-filled metadata and make any necessary adjustments
     *Note*: Ensure that the title, author, ISBN-13 and book cover are accurate and complete. If the book is part of a series, make sure to include the series name and number.
-    Hardcover provider ID /must/ be filled in for all ebooks, and Audible or iTunes provider IDs should be filled in for audiobooks. For books with both eBook and audiobook versions, you will likely need to perform a manual search to find the audiobook Metadata, see the If [Auto-fill does not pull correct/complete metadata](#if-auto-fill-does-not-pull-correctcomplete-metadata) section below for instructions on how to do this.
+    Hardcover provider ID /must/ be filled in for all ebooks, and Audible or iTunes provider IDs should be filled in for audiobooks. For books with both eBook and audiobook versions, you will likely need to perform a manual search to find the audiobook Metadata, see [If Auto-fill does not pull correct/complete metadata](#if-auto-fill-does-not-pull-correctcomplete-metadata) below for instructions on how to do this.
 
     ![Provider ID Fields](../assets/img/2026-11-28-CleaningLibraryBooks/ProviderIDs.png)
 7. Click "Save" to save the updated metadata
@@ -99,7 +102,8 @@ A Smart Scope is a saved search that allows you to filter and organize your libr
     ![Search Button](../assets/img/2026-11-28-CleaningLibraryBooks/Search.png)
 2. If not automatically filled, enter the book's title and author in the search fields
 3. Select the correct book from the search results (usually under best match)
-    *Note*: Hardcover metadata is preferred for eBooks, and Audible or iTunes metadata is preferred for audiobooks. If the book has both eBook and audiobook versions, you may need to perform the search twice, to find the correct metadata for each version. Be sure to click "Save" between each search.
+    > Hardcover metadata is preferred for eBooks, and Audible or iTunes metadata is preferred for audiobooks. If the book has both eBook and audiobook versions, you may need to perform the search twice, to find the correct metadata for each version. Be sure to click "Save" between each search.
+    {: .prompt-tip }
 4. Click "Use all..." to apply the selected metadata to the book
 **OR**
 5. Click "Use" beside individual metadata fields to apply only specific metadata to the book
