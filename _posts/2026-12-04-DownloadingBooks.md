@@ -41,7 +41,7 @@ This guide will walk you through the process of downloading new eBooks and Audio
 
 ## Filing Downloaded Books in BookOrbit
 
-1. Once a book as finished downloading, it will appear in the "Library Dock" section of BookOrbit. Click the "Library Dock" button to view the downloaded books.
+1. Once a book has finished downloading, it will appear in the "Library Dock" section of BookOrbit. Click the "Library Dock" button to view the downloaded books.
     > If you do not see the "Library Dock" button, please contact an administrator to ensure that you have the correct permissions to view the Library Dock.
     {: .prompt-warning }
 
